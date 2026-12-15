@@ -10,3 +10,5 @@ make
 The event count defaults to 262,144. The app writes `movements-preview.csv` and `balances.csv`. CUDA Thrust sorts packed warehouse/SKU keys and reduces matching records. A CPU map checks every output group. Requires an NVIDIA GPU and the CUDA Toolkit.
 
 The saved L4 run matched all 2,048 warehouse/SKU groups. The log and both CSVs are in `evidence/`.
+
+![Net stock change per warehouse](evidence/net-by-warehouse.png)
